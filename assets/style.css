@@ -1,52 +1,33 @@
-/* DIMO — stile base (colori dalla slide SYSTEM) */
+/* DIMO — stile base */
 :root{
-  --bg:#000;
-  --text:#d0d0d0;
-  --white:#fff;
-  --muted:#8a8a8a;
+  --bg:#fff;
+  --text:#000;
+  --muted:#6b6b6b;
   --accent:#7CFC00;
-  --line:#fff;
-  --radius:14px;
+  --line:#000;
   --font:"Inter Tight","Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{background:var(--bg)}
-body{background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.4;min-height:100vh;display:flex;flex-direction:column}
+html,body{background:var(--bg)}
+body{color:var(--text);font-family:var(--font);line-height:1.4;min-height:100vh;display:flex;flex-direction:column}
 a{color:inherit;text-decoration:none}
 
-/* barra in alto, come l'intestazione della slide */
-.topline{display:flex;justify-content:space-between;padding:18px 40px 0;color:var(--muted);font-size:14px}
-
 /* navigazione */
-header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 40px;border-bottom:1px solid #222;position:sticky;top:0;background:var(--bg);z-index:10}
+header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 40px;border-bottom:1px solid #e5e5e5;position:sticky;top:0;background:var(--bg);z-index:10}
 .logo img{height:38px;display:block}
 nav ul{display:flex;gap:10px;list-style:none;flex-wrap:wrap}
-nav a{display:block;padding:8px 16px;border:1.5px solid var(--line);border-radius:999px;color:var(--white);font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
-nav a:hover{border-color:var(--accent);color:var(--accent)}
-nav a.active{background:var(--accent);border-color:var(--accent);color:#000}
+nav a{display:block;padding:8px 16px;border:1.5px solid var(--line);border-radius:999px;color:var(--text);font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+nav a:hover{background:var(--text);color:var(--bg)}
+nav a.active{background:var(--accent);border-color:var(--text);color:#000}
 
-/* titolo grande di pagina */
+/* titolo di pagina */
 main{flex:1;padding:40px}
 .page-title{font-size:clamp(64px,13vw,200px);font-weight:900;line-height:.85;letter-spacing:-.04em;color:var(--text);margin:10px 0 50px}
-.page-title .dot{color:var(--accent)}
+.page-title .dot{color:var(--accent);-webkit-text-stroke:2px #000}
 
-/* sezioni: box con bordo bianco arrotondato */
-.sections{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
-.box{border:1.5px solid var(--line);border-radius:var(--radius);padding:24px;min-height:180px;display:flex;flex-direction:column;gap:10px;position:relative}
-.box .num{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.08em}
-.box h2{color:var(--white);font-size:22px;font-weight:800;text-transform:uppercase;letter-spacing:.01em}
-.box p{color:var(--muted);font-size:15px}
-.box.wide{grid-column:1/-1;min-height:260px}
-.box .sub{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
-.box .sub span{border:1.5px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;text-transform:uppercase}
-
-/* gruppo di sezioni con etichetta (es. Produzione / Open source) */
-.group{margin:40px 0 16px;color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:14px;display:flex;align-items:center;gap:12px}
-.group::after{content:"";flex:1;height:1.5px;background:var(--accent)}
-
-footer{padding:24px 40px;border-top:1px solid #222;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer{padding:24px 40px;border-top:1px solid #e5e5e5;color:var(--muted);font-size:13px}
 
 @media (max-width:720px){
   header{flex-direction:column;align-items:flex-start;position:static}
-  main,header,footer,.topline{padding-left:20px;padding-right:20px}
+  main,header,footer{padding-left:20px;padding-right:20px}
 }
