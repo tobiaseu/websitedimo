@@ -1,31 +1,70 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About · DIMO</title>
+  <title>About · INKODY</title>
+  <meta name="description" content="Open by design. Born at Politecnico di Torino.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Gochi+Hand&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
+  <script type="module" src="assets/js/site.js"></script>
 </head>
 <body>
-  <header>
-    <a class="logo" href="index.html"><img src="assets/dimo-logo.png" alt="DIMO"></a>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="dimo.html">DIMO</a></li>
-        <li><a href="app.html">App</a></li>
-        <li><a href="build.html">Build</a></li>
-        <li><a href="community.html">Community</a></li>
-        <li><a href="about.html" class="active">About</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main>
-    <h1 class="page-title">ABOUT<span class="dot">.</span></h1>
+  <a class="visually-hidden" href="#main">Skip to content</a>
+  <header data-nav></header>
+  <main id="main">
+    <section class="section hero">
+      <div class="split">
+        <div class="stack">
+          <span class="hand">About</span>
+          <h1>Open by design</h1>
+          <p class="muted">Born in the Design by Components course at Politecnico di Torino.</p>
+        </div>
+        <div class="ph ph--hero" role="img" aria-label="team photo (placeholder)">team photo</div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="head">
+        <span class="hand">Team</span>
+        <h2>Matrioska</h2>
+      </div>
+      <div class="grid g6">
+        <div class="card card--center"><svg data-doodle="101" data-count="1" data-ratio="1" aria-hidden="true" style="width:120px;border-radius:50%;background:var(--white)"></svg><h3>Francesco Bogetto</h3><p class="muted">Role</p></div>
+        <div class="card card--center"><svg data-doodle="102" data-count="1" data-ratio="1" aria-hidden="true" style="width:120px;border-radius:50%;background:var(--white)"></svg><h3>Tobia Seu</h3><p class="muted">Role</p></div>
+        <div class="card card--center"><svg data-doodle="103" data-count="1" data-ratio="1" aria-hidden="true" style="width:120px;border-radius:50%;background:var(--white)"></svg><h3>Federico Maida</h3><p class="muted">Role</p></div>
+        <div class="card card--center"><svg data-doodle="104" data-count="1" data-ratio="1" aria-hidden="true" style="width:120px;border-radius:50%;background:var(--white)"></svg><h3>Jiayu Liu</h3><p class="muted">Role</p></div>
+        <div class="card card--center"><svg data-doodle="105" data-count="1" data-ratio="1" aria-hidden="true" style="width:120px;border-radius:50%;background:var(--white)"></svg><h3>Giulia Pugliese</h3><p class="muted">Role</p></div>
+        <div class="card card--center"><svg data-doodle="106" data-count="1" data-ratio="1" aria-hidden="true" style="width:120px;border-radius:50%;background:var(--white)"></svg><h3>Davide Portigliatti</h3><p class="muted">Role</p></div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="head">
+        <span class="hand">Why open</span>
+        <h2>Three ideas</h2>
+      </div>
+      <div class="grid g3">
+        <div class="card card--big"><svg data-doodle="201" data-count="1" data-ratio="3" aria-hidden="true" style="width:140px;background:none"></svg><h3>Open</h3><p class="muted">Anyone can build and improve it.</p></div>
+        <div class="card card--big"><svg data-doodle="202" data-count="1" data-ratio="3" aria-hidden="true" style="width:140px;background:none"></svg><h3>Modular</h3><p class="muted">It grows with new modules.</p></div>
+        <div class="card card--big"><svg data-doodle="203" data-count="1" data-ratio="3" aria-hidden="true" style="width:140px;background:none"></svg><h3>Playful</h3><p class="muted">Music as serious play.</p></div>
+      </div>
+    </section>
+    <section class="section" id="contact">
+      <div class="split split--wide">
+      <div class="head">
+        <span class="hand">Contact</span>
+        <h2>Say hello</h2>
+      </div>
+        <form class="form" data-mailto="info@tobiaseu.com">
+          <label class="visually-hidden" for="email">Your email</label>
+          <input class="field" id="email" type="email" placeholder="Your email" required autocomplete="email">
+          <button class="btn btn--primary" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
   </main>
-  <footer><span>DIMO · progetto open source</span></footer>
+  <footer data-footer></footer>
 </body>
 </html>
