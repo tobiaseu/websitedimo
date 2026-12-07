@@ -1,31 +1,88 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>App · DIMO</title>
+  <title>App · INKODY</title>
+  <meta name="description" content="Sheet Reader: the web app that reads the sheet and plays it.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Gochi+Hand&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
+  <script type="module" src="assets/js/site.js"></script>
 </head>
 <body>
-  <header>
-    <a class="logo" href="index.html"><img src="assets/dimo-logo.png" alt="DIMO"></a>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="dimo.html">DIMO</a></li>
-        <li><a href="app.html" class="active">App</a></li>
-        <li><a href="build.html">Build</a></li>
-        <li><a href="community.html">Community</a></li>
-        <li><a href="about.html">About</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main>
-    <h1 class="page-title">APP<span class="dot">.</span></h1>
+  <a class="visually-hidden" href="#main">Skip to content</a>
+  <header data-nav></header>
+  <main id="main">
+    <section class="section hero">
+      <div class="split">
+        <div class="stack">
+          <span class="hand">App</span>
+          <h1>Sheet Reader</h1>
+          <p class="muted">The web app that reads the sheet and plays it.</p>
+          <div class="actions"><a class="btn btn--primary" data-link="reader" href="#">Open the app</a><a class="btn btn--secondary" href="#sheets">Guide sheets</a></div>
+        </div>
+        <div class="ph ph--hero" role="img" aria-label="app screenshot (placeholder)">app screenshot</div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="head">
+        <span class="hand">Requirements</span>
+        <h2>What you need</h2>
+      </div>
+      <div class="grid g3">
+        <div class="card"><h3>Device</h3><p class="muted">Computer, tablet or Raspberry Pi.</p></div>
+        <div class="card"><h3>Browser</h3><p class="muted">Chrome or Safari.</p></div>
+        <div class="card"><h3>Camera</h3><p class="muted">Built-in or USB.</p></div>
+      </div>
+    </section>
+    <section class="section" id="sheets">
+      <div class="head">
+        <span class="hand">Guide sheets</span>
+        <h2>Song, Beat, Ruler</h2>
+        <p class="muted">A3, black and white, ready to print.</p>
+      </div>
+      <div class="grid g3">
+        <div class="card"><img class="doodle" src="assets/sheets/1-song-blank.png" alt="Song guide sheet" loading="lazy" style="object-fit:cover"><h3>Song</h3><p class="muted">Ages 5–7 · 8 notes</p><a class="btn btn--link" href="assets/sheets/1-song-blank.png" download>Download</a></div>
+        <div class="card"><img class="doodle" src="assets/sheets/2-beat-blank.png" alt="Beat guide sheet" loading="lazy" style="object-fit:cover"><h3>Beat</h3><p class="muted">Ages 8–10 · shapes and rhythm</p><a class="btn btn--link" href="assets/sheets/2-beat-blank.png" download>Download</a></div>
+        <div class="card"><img class="doodle" src="assets/sheets/3-ruler-blank.png" alt="Ruler guide sheet" loading="lazy" style="object-fit:cover"><h3>Ruler</h3><p class="muted">Ages 10+ · blank sheet</p><a class="btn btn--link" href="assets/sheets/3-ruler-blank.png" download>Download</a></div>
+      </div>
+      <div class="after"><a class="btn btn--primary" href="assets/sheets/guide-sheets-A3.pdf" download>Download all (PDF)</a></div>
+    </section>
+    <section class="section">
+      <div class="head">
+        <span class="hand">Tutorial</span>
+        <h2>How to use it</h2>
+      </div>
+      <div class="split" style="grid-template-columns:2fr 1fr">
+        <div class="ph ph--wide" role="img" aria-label="video (placeholder)">video</div>
+        <ol class="steps-inline">
+          <li><span class="num">1</span>Open the app</li>
+          <li><span class="num">2</span>Frame the sheet</li>
+          <li><span class="num">3</span>Press play</li>
+          <li><span class="num">4</span>Change and listen</li>
+        </ol>
+      </div>
+    </section>
+    <section class="section">
+      <div class="grid g2" style="gap:80px">
+        <div>
+      <div class="head">
+        <span class="hand">Updates</span>
+        <h2>Release notes</h2>
+      </div>
+          <ul class="rows"><li><span>v8</span><span>Current</span></li><li><span>v7</span><span>Sequencer</span></li><li><span>v6</span><span>Phone camera</span></li></ul>
+        </div>
+        <div class="stack">
+          <span class="hand">Help</span>
+          <h2>Something not working?</h2>
+          <div class="actions"><a class="btn btn--primary" href="community.html#forum">Ask the forum</a><a class="btn btn--link" href="https://github.com/tobiaseu/lettore-disegni/issues" target="_blank" rel="noopener">Report a bug ↗</a></div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer><span>DIMO · progetto open source</span></footer>
+  <footer data-footer></footer>
 </body>
 </html>

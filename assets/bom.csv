@@ -1,0 +1,6 @@
+part,description,cost_eur,note
+Console,"Raspberry Pi 4 1 GB, camera OV5647, LED bar WS2812B, speaker + MAX98357A, power supply, 3D printed case",105.50,indicative
+Colours module,"5 colour keys + VOL / TONE / ECHO, RP2040-Zero",11.20,indicative
+Controls module,"PLAY/STOP, REC, RESTART, TEMPO, RP2040-Zero",9.50,indicative
+Photos module,"ST7789 1.69in display, 4 slots + SEQUENCE",13.10,indicative
+Total,,139.30,
