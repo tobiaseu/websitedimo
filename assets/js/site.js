@@ -1,5 +1,6 @@
 // Parti comuni a tutte le pagine: menu, footer, disegni, filtri.
-import { renderDoodle } from './marks.js';
+import { renderDoodle, ensureGrainFilter } from './marks.js';
+ensureGrainFilter();
 
 const PAGES = [
   ['index.html', 'Home'], ['dimo.html', 'DIMO'], ['app.html', 'App'],
@@ -20,8 +21,8 @@ if (nav) {
     <a class="nav__logo" href="index.html"><img src="assets/img/inkody-logo.svg" alt="INKODY home" width="93" height="24"></a>
     <ul class="nav__links" id="menu">${PAGES.map(([h, t]) => `<li><a href="${h}"${cur(h)}>${t}</a></li>`).join('')}</ul>
     <div class="nav__right">
-      <button class="btn btn--small nav__burger" aria-expanded="false" aria-controls="menu">Menu</button>
-      <a class="btn btn--primary btn--small" href="play.html"${cur('play.html')}>Play</a>
+      <button class="btn btn--secondary btn--small nav__burger" aria-expanded="false" aria-controls="menu">Menu</button>
+      <a class="btn btn--primary nav__play" href="play.html"${cur('play.html')}>Play</a>
     </div>`;
   const b = nav.querySelector('.nav__burger');
   b.addEventListener('click', () => {
