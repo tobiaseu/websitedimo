@@ -202,17 +202,17 @@
     },
     // alieno verde
     function alien(b) {
-      const cx = 890, cy = 1035 - Y;
+      const cx = 800, cy = 1035 - Y;
       const blob = ellipse(cx, cy, 74, 66, { bumps: 11, bumpAmp: 0.05, turns: 1.05 });
       b.fill(ellipse(cx, cy, 70, 62, { bumps: 11, bumpAmp: 0.05, turns: 1 }), C.green, { angle: 18, gapPx: 6, w: 6, speed: 4200 });
       b.line(blob, C.greenDark, 5, { speed: 1300 });
-      [[850, 990, 832, 958, 830, 940], [888, 972, 886, 952, 886, 935], [926, 982, 940, 950, 942, 932]].forEach(([x0, y0, x1, y1, ex, ey]) => {
+      [[760, 990, 742, 958, 740, 940], [798, 972, 796, 952, 796, 935], [836, 982, 850, 950, 852, 932]].forEach(([x0, y0, x1, y1, ex, ey]) => {
         b.line([[x0, y0 - Y], [x1, y1 - Y]], C.greenDark, 4, { speed: 700, wob: 0.6 });
         b.line(ellipse(ex, ey - Y, 16, 16, { turns: 1.1 }), C.greenDark, 4, { speed: 700, wob: 0.5 });
         b.line(ellipse(ex, ey - Y, 3.5, 3.5, { turns: 2 }), C.black, 6, { speed: 200, wob: 0 });
       });
-      b.line([[858, 1052 - Y], [878, 1066 - Y], [902, 1068 - Y], [930, 1050 - Y]], C.black, 5, { speed: 700 });
-      b.line([[874, 1064 - Y], [878, 1074 - Y]], C.black, 4, { speed: 300, wob: 0 });
+      b.line([[768, 1052 - Y], [788, 1066 - Y], [812, 1068 - Y], [840, 1050 - Y]], C.black, 5, { speed: 700 });
+      b.line([[784, 1064 - Y], [788, 1074 - Y]], C.black, 4, { speed: 300, wob: 0 });
     },
     // note musicali verdi
     function note(b) {
@@ -241,7 +241,7 @@
   // posizioni su schermi stretti (telefono in verticale): [x, y] in frazioni della hero, scala relativa
   const MOBILE = {
     bigStar: [0.2, 0.12, 0.95], smiley: [0.8, 0.13, 0.85], dino: [0.24, 0.84, 0.85], flower: [0.8, 0.86, 0.8],
-    blueStars: [0.53, 0.07, 0.9], alien: [0.52, 0.94, 0.7], note: [0.88, 0.71, 0.7], stick: [0.12, 0.72, 0.75],
+    blueStars: [0.53, 0.07, 0.9], alien: [0.5, 0.94, 0.7], note: [0.88, 0.71, 0.7], stick: [0.12, 0.72, 0.75],
   };
 
   function buildScene() {
