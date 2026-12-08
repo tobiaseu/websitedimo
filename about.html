@@ -4,67 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About · INKODY</title>
-  <meta name="description" content="Open by design. Born at Politecnico di Torino.">
+  <meta name="description" content="INKODY · Turn drawings into music. Draw on paper, DIMO plays it.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
-  <script type="module" src="assets/js/site.js"></script>
 </head>
 <body>
-  <a class="visually-hidden" href="#main">Skip to content</a>
-  <header data-nav></header>
-  <main id="main">
-    <section class="section hero">
-      <div class="split">
-        <div class="stack">
-          <span class="hand">About</span>
-          <h1>Open by design</h1>
-          <p class="muted">Born in the Design by Components course at Politecnico di Torino.</p>
-        </div>
-        <div class="ph ph--hero" role="img" aria-label="team photo (placeholder)">team photo</div>
-      </div>
-    </section>
-    <section class="section">
-      <div class="head">
-        <span class="hand">Team</span>
-        <h2>Matrioska</h2>
-      </div>
-      <div class="grid g6">
-        <div class="card card--center"><svg data-doodle="101" data-count="1" data-ratio="1" aria-hidden="true" style="width:120px;border-radius:50%;background:var(--white)"></svg><h3>Name Surname</h3><p class="muted">Role</p></div>
-        <div class="card card--center"><svg data-doodle="102" data-count="1" data-ratio="1" aria-hidden="true" style="width:120px;border-radius:50%;background:var(--white)"></svg><h3>Name Surname</h3><p class="muted">Role</p></div>
-        <div class="card card--center"><svg data-doodle="103" data-count="1" data-ratio="1" aria-hidden="true" style="width:120px;border-radius:50%;background:var(--white)"></svg><h3>Name Surname</h3><p class="muted">Role</p></div>
-        <div class="card card--center"><svg data-doodle="104" data-count="1" data-ratio="1" aria-hidden="true" style="width:120px;border-radius:50%;background:var(--white)"></svg><h3>Name Surname</h3><p class="muted">Role</p></div>
-        <div class="card card--center"><svg data-doodle="105" data-count="1" data-ratio="1" aria-hidden="true" style="width:120px;border-radius:50%;background:var(--white)"></svg><h3>Name Surname</h3><p class="muted">Role</p></div>
-        <div class="card card--center"><svg data-doodle="106" data-count="1" data-ratio="1" aria-hidden="true" style="width:120px;border-radius:50%;background:var(--white)"></svg><h3>Name Surname</h3><p class="muted">Role</p></div>
-      </div>
-    </section>
-    <section class="section">
-      <div class="head">
-        <span class="hand">Why open</span>
-        <h2>Three ideas</h2>
-      </div>
-      <div class="grid g3">
-        <div class="card card--big"><svg data-doodle="201" data-count="1" data-ratio="3" aria-hidden="true" style="width:140px;background:none"></svg><h3>Open</h3><p class="muted">Anyone can build and improve it.</p></div>
-        <div class="card card--big"><svg data-doodle="202" data-count="1" data-ratio="3" aria-hidden="true" style="width:140px;background:none"></svg><h3>Modular</h3><p class="muted">It grows with new modules.</p></div>
-        <div class="card card--big"><svg data-doodle="203" data-count="1" data-ratio="3" aria-hidden="true" style="width:140px;background:none"></svg><h3>Playful</h3><p class="muted">Music as serious play.</p></div>
-      </div>
-    </section>
-    <section class="section" id="contact">
-      <div class="split split--wide">
-      <div class="head">
-        <span class="hand">Contact</span>
-        <h2>Say hello</h2>
-      </div>
-        <form class="form" data-mailto="info@tobiaseu.com">
-          <label class="visually-hidden" for="email">Your email</label>
-          <input class="field" id="email" type="email" placeholder="Your email" required autocomplete="email">
-          <button class="btn btn--primary" type="submit">Send</button>
-        </form>
-      </div>
-    </section>
+  <header class="nav">
+    <a class="nav__logo" href="index.html"><img src="assets/img/inkody-logo.svg" alt="INKODY" width="108" height="28"></a>
+    <nav class="nav__links" aria-label="Menu"><a href="index.html">Home</a><a href="dimo.html">DIMO</a><a href="build.html">Build it</a><a href="community.html">Community</a><a href="about.html" aria-current="page">About</a></nav>
+    <div class="nav__right"><a class="nav__login" href="login.html">Log in</a><a class="btn btn--yellow" href="index.html#play">Play</a></div>
+  </header>
+  <main class="wire">
+    <h1 class="wire__title">About</h1>
+    <div class="wire__row" style="--n:1"><div class="wb" style="--h:360px"></div></div>
+    <div class="wire__row" style="--n:2"><div class="wb" style="--h:280px"></div><div class="wb" style="--h:280px"></div></div>
+    <div class="wire__row" style="--n:3"><div class="wb" style="--h:200px"></div><div class="wb" style="--h:200px"></div><div class="wb" style="--h:200px"></div></div>
   </main>
-  <footer data-footer></footer>
 </body>
 </html>
