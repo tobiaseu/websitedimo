@@ -109,6 +109,18 @@ button { font: inherit; color: inherit; }
 .hero.is-playing .intro { opacity: 0; transform: scale(.97); pointer-events: none; }
 .hero.is-playing .intro__cta { pointer-events: none; }
 
+/* "Scroll to explore" in fondo alla hero */
+.scroll-hint {
+  margin: clamp(26px, calc(56px * var(--k, 1)), 56px) 0 0; font-size: 15px; color: #6b6b6b; letter-spacing: .01em;
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+}
+.scroll-hint::after {
+  content: ""; width: 9px; height: 9px;
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg); animation: hint 1.8s ease-in-out infinite;
+}
+@keyframes hint { 0%, 100% { transform: translateY(0) rotate(45deg); opacity: .5; } 50% { transform: translateY(5px) rotate(45deg); opacity: 1; } }
+
 /* Barra strumenti (stile Note di Apple) */
 .tools {
   position: absolute; left: 50%; bottom: 26px;
@@ -155,4 +167,5 @@ button { font: inherit; color: inherit; }
 }
 @media (prefers-reduced-motion: reduce) {
   .intro, .tools { transition: none; }
+  .scroll-hint::after { animation: none; }
 }

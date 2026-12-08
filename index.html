@@ -15,7 +15,7 @@
   <header class="nav">
     <a class="nav__logo" href="index.html"><img src="assets/img/inkody-logo.svg" alt="INKODY" width="108" height="28"></a>
     <nav class="nav__links" aria-label="Menu"><a href="index.html" aria-current="page">Home</a><a href="dimo.html">DIMO</a><a href="build.html">Build it</a><a href="community.html">Community</a><a href="about.html">About</a></nav>
-    <div class="nav__right"><a class="nav__login" href="login.html">Log in</a><button class="btn btn--yellow" data-play="nav">Play</button></div>
+    <div class="nav__right"><a class="nav__login" href="login.html">Log in</a><a class="btn btn--yellow" href="play.html">Play</a></div>
   </header>
   <main class="hero" data-hero>
     <canvas id="ink" aria-label="Drawing sheet"></canvas>
@@ -26,6 +26,7 @@
         <button class="btn btn--yellow btn--big" data-play="hero">Play</button>
         <a class="btn btn--outline btn--big" href="dimo.html">See how it works</a>
       </div>
+      <p class="scroll-hint">Scroll to explore</p>
     </div>
     <div class="tools" role="toolbar" aria-label="Colors">
       <button class="tool" data-tool="black" style="--c:#252525" aria-pressed="false" aria-label="Black · bass"></button>
@@ -39,6 +40,5 @@
   </main>
   <script src="assets/js/drawings.js"></script>
   <script src="assets/js/hero.js"></script>
-  <script>if (location.hash === '#play') { history.replaceState(null, '', location.pathname); }</script>
 </body>
 </html>
