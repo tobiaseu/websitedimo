@@ -1,37 +1,27 @@
 # INKODY · sito web
 
-Sito del progetto DIMO (Design by Components, Politecnico di Torino, team Matrioska).
+Sito del progetto DIMO (Design by Components, Politecnico di Torino).
 Live: https://tobiaseu.github.io/websitedimo/ (GitHub Pages da `main`, si aggiorna a ogni push).
 
-Disegno di partenza: file Figma "DIMO – Sito web", pagine 🖥 Schermate desktop.
-
-## Come è fatto
-
-HTML + CSS + JavaScript, **senza build**: si modifica un file, si fa push e va online.
+## Com'è fatto
+HTML + CSS + JavaScript, senza build.
 
 | File | Cosa contiene |
 | --- | --- |
-| `index.html` … `play.html` | Le 7 pagine (Home, DIMO, App, Build, Community, About, Play) |
-| `assets/style.css` | Tutto lo stile. Colori e misure in `:root` |
-| `assets/js/site.js` | Menu e footer (uguali su tutte le pagine), filtri galleria, form contatto |
-| `assets/js/marks.js` | Segni a pennarello (zig-zag, forme, grana) e colore → strumento |
-| `assets/js/audio.js` | Suoni: 5 strumenti + 4 percussioni (Web Audio) |
-| `assets/js/sequencer.js` | La barra che scorre e suona gli eventi |
-| `assets/js/home.js` | Home: disegni che compaiono + demo "Start playing now" |
-| `assets/js/pad.js` | Play: tavolo da disegno nel browser che suona |
+| `index.html` | Home: hero interattiva |
+| `dimo.html`, `build.html`, `community.html`, `about.html`, `login.html` | Pagine ancora in wireframe grigio |
+| `assets/style.css` | Stile. Palette in `:root` |
+| `assets/js/drawings.js` | I disegni della home (tratti, tratteggi, tempi, posizioni su telefono) |
+| `assets/js/hero.js` | Animazione dei disegni, linea del tempo, suoni, colori + gomma, reset con lo scroll |
 
-Regole: colore = strumento (rosso chitarra, giallo violino, verde flauto, blu piano, nero basso),
-altezza = nota (scala pentatonica), forme piene = percussioni.
+## La hero
+1. I disegni si tracciano da soli come fatti a mano, tutti entro ~14 s.
+2. **Play**: spariscono titolo e bottoni, la linea del tempo scorre da sinistra (32 passi, ~6 s) e legge la tela.
+   Altezza = nota (pentatonica di Do), colore = strumento: nero basso, rosso chitarra, blu piano, verde flauto, giallo violino.
+   In basso: 5 colori + gomma per disegnare sopra.
+3. **Scroll in giù** (o Stop, freccia giù, Esc) = si cancella tutto e riparte "Turn drawings into music".
 
 ## Provare in locale
-
 ```
 python3 -m http.server 8000
 ```
-poi apri http://localhost:8000
-
-## Da fare
-- Font FFF Acid Grotesk: metti il file in `assets/fonts/` e togli il commento in cima a `style.css`.
-- Foto e immagini al posto dei segnaposto (`.ph`).
-- Suoni veri: sostituire i synth di `audio.js` con i campioni della v8 del lettore.
-- Forum, galleria e add-on veri (ora sono esempi).

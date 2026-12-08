@@ -3,86 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Build · INKODY</title>
-  <meta name="description" content="Build your own DIMO: open files, standard parts, a 3D printed case.">
+  <title>Build it · INKODY</title>
+  <meta name="description" content="INKODY · Turn drawings into music. Draw on paper, DIMO plays it.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
-  <script type="module" src="assets/js/site.js"></script>
 </head>
 <body>
-  <a class="visually-hidden" href="#main">Skip to content</a>
-  <header data-nav></header>
-  <main id="main">
-    <section class="section hero">
-      <div class="split">
-        <div class="stack">
-          <span class="hand">Build</span>
-          <h1>Build your own</h1>
-          <p class="muted">Open files, standard parts, a 3D printed case.</p>
-          <div class="actions"><a class="btn btn--primary" href="#files">Download files</a><a class="btn btn--secondary" href="#licenses">Licenses</a></div>
-        </div>
-        <div class="ph ph--hero" role="img" aria-label="exploded view (placeholder)">exploded view</div>
-      </div>
-    </section>
-    <section class="section" id="licenses">
-      <div class="head">
-        <span class="hand">Open design</span>
-        <h2>What you can do</h2>
-      </div>
-      <div class="grid g3">
-        <div class="card"><h3>Hardware</h3><p class="muted">License to be defined</p></div>
-        <div class="card"><h3>Software</h3><p class="muted">License to be defined</p></div>
-        <div class="card"><h3>Content</h3><p class="muted">License to be defined</p></div>
-      </div>
-    </section>
-    <section class="section">
-      <div class="head">
-        <span class="hand">Steps</span>
-        <h2>From print to sound</h2>
-      </div>
-      <ol class="grid g4" style="list-style:none;margin:0;padding:0">
-        <li class="card"><span class="num">1</span><h3>Print</h3><p class="muted">The case in PLA.</p></li>
-        <li class="card"><span class="num">2</span><h3>Assemble</h3><p class="muted">Electronics and wiring.</p></li>
-        <li class="card"><span class="num">3</span><h3>Install</h3><p class="muted">Software on the Pi.</p></li>
-        <li class="card"><span class="num">4</span><h3>Calibrate</h3><p class="muted">Camera and sheet.</p></li>
-      </ol>
-      <div class="after"><a class="btn btn--secondary" aria-disabled="true">Assembly guide · soon</a></div>
-    </section>
-    <section class="section">
-      <div class="grid g2" style="gap:80px">
-        <div class="stack">
-      <div class="head">
-        <span class="hand">Bill of materials</span>
-        <h2>Parts and costs</h2>
-        <p class="muted">About 139 € in total.</p>
-      </div>
-          <div class="actions"><a class="btn btn--primary" href="assets/bom.csv" download>Download BOM (CSV)</a></div>
-        </div>
-        <ul class="rows"><li><span>Console (Pi 4, camera, LED bar, speaker)</span><span>105.50 €</span></li><li><span>Colours module</span><span>11.20 €</span></li><li><span>Controls module</span><span>9.50 €</span></li><li><span>Photos module</span><span>13.10 €</span></li><li><span>Total</span><span>~139 €</span></li></ul>
-      </div>
-    </section>
-    <section class="section" id="files">
-      <div class="head">
-        <span class="hand">Files</span>
-        <h2>Console and modules</h2>
-      </div>
-      <div class="grid g4">
-        <div class="card"><div class="ph " role="img" aria-label="console (placeholder)">console</div><h3>Console</h3><div class="tags"><span class="tag">STL</span><span class="tag">STEP</span></div></div>
-        <div class="card"><div class="ph " role="img" aria-label="module a (placeholder)">module a</div><h3>Module A</h3><div class="tags"><span class="tag">STL</span><span class="tag">STEP</span></div></div>
-        <div class="card"><div class="ph " role="img" aria-label="module b (placeholder)">module b</div><h3>Module B</h3><div class="tags"><span class="tag">STL</span><span class="tag">STEP</span></div></div>
-        <div class="card"><div class="ph " role="img" aria-label="accessories (placeholder)">accessories</div><h3>Accessories</h3><div class="tags"><span class="tag">STL</span><span class="tag">STEP</span></div></div>
-      </div>
-    </section>
-    <section class="section">
-      <div class="card card--big" style="flex-direction:row;justify-content:space-between;align-items:center;flex-wrap:wrap">
-        <div class="stack" style="gap:10px"><span class="hand">Open source</span><h2>Read the code</h2><p class="muted">Python reader and Sheet Reader web app.</p></div>
-        <a class="btn btn--primary" data-link="github" href="#">View on GitHub ↗</a>
-      </div>
-    </section>
+  <header class="nav">
+    <a class="nav__logo" href="index.html"><img src="assets/img/inkody-logo.svg" alt="INKODY" width="108" height="28"></a>
+    <nav class="nav__links" aria-label="Menu"><a href="index.html">Home</a><a href="dimo.html">DIMO</a><a href="build.html" aria-current="page">Build it</a><a href="community.html">Community</a><a href="about.html">About</a></nav>
+    <div class="nav__right"><a class="nav__login" href="login.html">Log in</a><a class="btn btn--yellow" href="index.html#play">Play</a></div>
+  </header>
+  <main class="wire">
+    <h1 class="wire__title">Build it</h1>
+    <div class="wire__row" style="--n:1"><div class="wb" style="--h:300px"></div></div>
+    <div class="wire__row" style="--n:3"><div class="wb" style="--h:200px"></div><div class="wb" style="--h:200px"></div><div class="wb" style="--h:200px"></div></div>
+    <div class="wire__row" style="--n:2"><div class="wb" style="--h:260px"></div><div class="wb" style="--h:260px"></div></div>
+    <div class="wire__row" style="--n:1"><div class="wb" style="--h:140px"></div></div>
   </main>
-  <footer data-footer></footer>
 </body>
 </html>
