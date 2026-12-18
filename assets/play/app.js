@@ -381,9 +381,9 @@
     MODS.forEach(function (m) { m.g.style.display = mob && !m.slot ? 'none' : ''; });
     var a = box(A4.x, A4.y, A4.w, A4.h);
     put($('a4cta'), a); put($('a4busy'), a);
-    /* comandi del foglio: sotto il foglio sul computer, dentro l'angolo in alto sul telefono (sotto non c'è spazio) */
+    /* comandi del foglio: sotto il foglio sul computer, sotto il dispositivo sul telefono (sul foglio coprirebbero il disegno) */
     var t = $('a4tools'), k = a.width / A4.w; t.style.left = '';
-    if (mob) { t.style.top = (a.top + 6) + 'px'; t.style.right = (stage.clientWidth - a.left - a.width + 6) + 'px'; }
+    if (mob) { var bb = box(BODY.x, BODY.y + BODY.h, BODY.w, 1); t.style.top = (bb.top + 12) + 'px'; t.style.right = ((stage.clientWidth - t.offsetWidth) / 2) + 'px'; }
     else { t.style.top = (a.top + a.height + 4 * k) + 'px'; t.style.right = (stage.clientWidth - a.left - a.width + 16 * k) + 'px'; }
     $('a4cta').querySelector('.a4cta__hint').hidden = a.height < 190;
   }
@@ -497,7 +497,7 @@
   var CUR = { img: null, quad: null, res: null, source: '', urlE: null, urlV: null };
   var busy = false;
   function setBusy(s) { $('a4busy').hidden = !s; if (s) $('a4busyTxt').textContent = s; }
-  function showEmpty() { var has = !!CUR.res; $('a4cta').hidden = has || busy; $('a4tools').hidden = !has || busy; R.a4.classList.toggle('on', has); }
+  function showEmpty() { var has = !!CUR.res; $('a4cta').hidden = has || busy; $('a4tools').hidden = !has || busy; R.a4.classList.toggle('on', has); if (has && !busy) layout(); }
 
   async function scanFrom(img, source, quad, refine) {
     if (busy) return; busy = true; showEmpty(); setBusy(T.reading);
