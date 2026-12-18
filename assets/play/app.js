@@ -6,7 +6,7 @@
 (function () {
   'use strict';
   var M = window.DimoMusic, DS = window.DimoScan, NS = 'http://www.w3.org/2000/svg';
-  var SAMPLES = '/lettore-disegni/campioni/';
+  var SAMPLES = (window.DIMO_SOUND_ROOT || '/lettore-disegni/') + 'campioni/';
   var PAL = ['#52B48E', '#F5C862', '#5759E6', '#E04F5A', '#252525']; /* flauto, violino, piano, chitarra, basso */
   function $(id) { return document.getElementById(id); }
 
